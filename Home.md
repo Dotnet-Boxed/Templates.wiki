@@ -1,0 +1,1 @@
+The project template is fully commented, but if you want more information you can read my blog at <a href="http://rehansaeed.co.uk/asp-net-mvc-boilerplate/">RehanSaeed.co.uk</a>.
