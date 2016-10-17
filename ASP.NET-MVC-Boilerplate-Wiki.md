@@ -1,1 +1,0 @@
-All projects built from this template are fully commented and have links to all blog posts and tutorials needed to understand it.
