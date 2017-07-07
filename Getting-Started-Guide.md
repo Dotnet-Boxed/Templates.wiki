@@ -4,11 +4,11 @@ All projects built from this template contain comments and helpful links to docu
 
 # The ReadMe is Cool! Please Read It!
 
-The project contains a ReadMe.html file which is a ReadMe on steroid. It answers to the most common problems and provides a check-list of things you need to do finish the project off. You can mark items as checked and they will be remembered in the browsers local storage.
+The project contains a ReadMe.html file which is a ReadMe on steroids. It has answers to the most common problems and provides a checklist of things you need to do finish the project off. You can mark items as checked and they will be remembered in the browsers local storage.
 
 # Issues and Questions
 
-If you have any issues please raise an [issue](https://github.com/ASP-NET-MVC-Boilerplate/Templates/issues) if you think an answer might help others (issues are searchable) or log into the [Gitter chat room](https://gitter.im/ASP-NET-MVC-Boilerplate/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
+If you encounter any issues, please raise them [issue](https://github.com/ASP-NET-MVC-Boilerplate/Templates/issues). Participate in providing answers because they might help others (issues are searchable) or log into the [Gitter chat room](https://gitter.im/ASP-NET-MVC-Boilerplate/Lobby?utm_source=share-link&utm_medium=link&utm_campaign=share-link).
 
 # Release Notes and Updates
 
